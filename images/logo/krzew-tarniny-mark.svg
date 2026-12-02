@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title description">
+  <title id="title">Znak Fundacji Krzew Tarniny</title>
+  <desc id="description">Okrągła śliwka z dwoma liśćmi w kolorach Fundacji Krzew Tarniny</desc>
+  <path d="M57 49V26h7v23Z" fill="#241044" />
+  <path
+    d="M59 45c29-2 49 12 50 35 2 24-18 36-49 36-32 1-50-11-49-36 1-23 21-35 48-35Z"
+    fill="#6C3CE9"
+  />
+  <path
+    d="M53 46C32 52 24 68 25 88c1 15 13 24 34 28-31 1-49-11-48-36 1-22 19-34 42-34Z"
+    fill="#4D3A67"
+  />
+  <path
+    d="M60 28C49 15 31 13 18 20c7 16 23 23 42 9Z"
+    fill="#C8FF5C"
+  />
+  <path
+    d="M61 28C75 9 97 8 109 15c-4 20-24 30-48 14Z"
+    fill="#C8FF5C"
+  />
+  <path
+    d="M58 27 31 19M63 27l31-14"
+    fill="none"
+    stroke="#F7F3FF"
+    stroke-width="3"
+    stroke-linecap="round"
+    opacity=".7"
+  />
+</svg>
